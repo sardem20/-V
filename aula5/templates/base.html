@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" >
+    <title>{% block content %}{% endblock %}</title>
+</head>
+<body style: center:"">
+    <h1> Grupinho: <h1>
+    
+    {}
+        <p>vasco<p>
+            {% for usuario in usuarios %}
+            <button >{{ usuario.nome}}  {{ usuario.senha }} <button>
+                {% endblock%}
+</body>
+</html>
